@@ -37,7 +37,6 @@ Why am I being so complicated? See below...
  * Separate go.mods.
  * Separate pkgs.
 
-All legacy work will be done with a new module `/v1/pkg/***`.    
 All v2 work will be done with a new module `/v2/pkg/tcr`.   
 
 Apologies for all the confusion but if I don't do this, apparently I couldn't use the v2.0.0 tagging system and allow people to `@upgrade`. This is a stupid design choice by the `Go Modules` and was irrevocably harder to get VSCode to understand what the hell I was trying to do and therefore, not shit it's pants.  
